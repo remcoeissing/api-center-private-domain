@@ -1,0 +1,55 @@
+<mxfile host="65bd71144e">
+    <diagram id="PuWLbgR5gNjdr_EURlLQ" name="Page-1">
+        <mxGraphModel dx="527" dy="579" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="15" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="305" y="120" width="155" height="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="API Center&lt;br&gt;(apic-{solutionName})" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/web/API_Center.svg;" parent="1" vertex="1">
+                    <mxGeometry x="740" y="370" width="68" height="68" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="API Center - self-hosted portal&lt;br&gt;(sw-apic-{solutionName}" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/preview/Static_Apps.svg;" parent="1" vertex="1">
+                    <mxGeometry x="740" y="200" width="68" height="54" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" style="edgeStyle=none;html=1;" parent="1" source="4" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" style="edgeStyle=none;html=1;" parent="1" source="4" target="19" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="agw-{solutionName}" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Application_Gateways.svg;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="190" width="64" height="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="api-center.customer-domain.tld" style="edgeStyle=none;html=1;" parent="1" source="5" target="4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="User" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.user;" parent="1" vertex="1">
+                    <mxGeometry x="90" y="197" width="47.5" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="vnet-{solutionName}" style="verticalLabelPosition=middle;html=1;verticalAlign=middle;align=left;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.virtual_network;pointerEvents=1;labelPosition=right;" parent="1" vertex="1">
+                    <mxGeometry x="298" y="60.5" width="50" height="27.500000000000004" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="snet-agw" style="image;aspect=fixed;html=1;points=[];align=left;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;" parent="1" vertex="1">
+                    <mxGeometry x="315" y="100" width="68" height="40.72" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="80" width="390" height="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="snet-apic" style="image;aspect=fixed;html=1;points=[];align=left;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;" parent="1" vertex="1">
+                    <mxGeometry x="510" y="100" width="68" height="40.72" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="120" width="155" height="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="pep-sw-apic-{solutionName}" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Private_Endpoints.svg;" parent="1" vertex="1">
+                    <mxGeometry x="543.5" y="189.32" width="68" height="64.68" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" style="edgeStyle=none;html=1;entryX=0.02;entryY=0.383;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="19" target="3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

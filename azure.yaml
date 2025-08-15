@@ -1,0 +1,24 @@
+name: api-center-private-domain
+
+infra:
+  provider: bicep
+  path: infra
+  module: main.bicep
+
+hooks:
+  preprovision:
+    windows:
+      shell: pwsh
+      run: infra/scripts/preprovision-validate-certs.ps1
+    posix:
+      shell: pwsh
+      run: infra/scripts/preprovision-validate-certs.ps1
+  postprovision:
+    windows:
+      shell: pwsh
+      run: infra/scripts/postprovision-output-info.ps1
+      interactive: true
+    posix:
+      shell: pwsh
+      run: infra/scripts/postprovision-output-info.ps1
+      interactive: true
